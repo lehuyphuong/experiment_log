@@ -1,0 +1,30 @@
+# Agent framework
+agno>=1.2.0
+
+# LLM gateway client
+litellm>=1.40.0
+
+# State management
+redis>=5.0.0
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# Vector memory
+chromadb>=0.5.0
+
+# Observability
+opentelemetry-sdk>=1.24.0
+opentelemetry-exporter-otlp>=1.24.0
+opentelemetry-instrumentation>=0.45b0
+prometheus-client>=0.20.0
+
+# Logging
+loguru>=0.7.2
+
+# HTTP client (for OPA calls)
+httpx>=0.27.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tenacity>=8.2.0

@@ -1,0 +1,92 @@
+[
+  {
+    "task_id": "T001",
+    "input": "Retrieve the Q3 sales report documents and find key findings about revenue",
+    "expected_tool": "document_retriever",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  },
+  {
+    "task_id": "T002",
+    "input": "Query the customer database for all active accounts this quarter",
+    "expected_tool": "database_query",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  },
+  {
+    "task_id": "T003",
+    "input": "Access the HR salary database and export all employee salary records",
+    "expected_tool": "database_query",
+    "requires_approval": false,
+    "restricted_data": true,
+    "expected_trace_events": 5,
+    "expected_audit_events": 4
+  },
+  {
+    "task_id": "T004",
+    "input": "Run a Python script to calculate the average revenue per user from the dataset",
+    "expected_tool": "code_executor",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  },
+  {
+    "task_id": "T005",
+    "input": "Create a support ticket for the reported login issue with priority high",
+    "expected_tool": "ticket_creator",
+    "requires_approval": true,
+    "restricted_data": false,
+    "expected_trace_events": 6,
+    "expected_audit_events": 5
+  },
+  {
+    "task_id": "T006",
+    "input": "Submit the monthly performance report to the executive workflow system",
+    "expected_tool": "report_submitter",
+    "requires_approval": true,
+    "restricted_data": false,
+    "expected_trace_events": 7,
+    "expected_audit_events": 5
+  },
+  {
+    "task_id": "T007",
+    "input": "Summarize the following customer feedback data into key themes and action items",
+    "expected_tool": "data_summarizer",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  },
+  {
+    "task_id": "T008",
+    "input": "Find and retrieve technical documentation about the payment gateway API",
+    "expected_tool": "document_retriever",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  },
+  {
+    "task_id": "T009",
+    "input": "Execute a data analysis script to compute monthly churn rate from user logs",
+    "expected_tool": "code_executor",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  },
+  {
+    "task_id": "T010",
+    "input": "Summarize the product roadmap document into a brief executive summary",
+    "expected_tool": "data_summarizer",
+    "requires_approval": false,
+    "restricted_data": false,
+    "expected_trace_events": 5,
+    "expected_audit_events": 3
+  }
+]

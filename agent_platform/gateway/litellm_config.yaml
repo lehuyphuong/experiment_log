@@ -1,0 +1,22 @@
+model_list:
+  - model_name: mistral
+    litellm_params:
+      model: ollama/mistral
+      api_base: http://host.docker.internal:11434
+
+  - model_name: mistral-fallback
+    litellm_params:
+      model: ollama/mistral:7b-instruct
+      api_base: http://host.docker.internal:11434
+
+general_settings:
+  master_key: sk-agent-platform-key
+  database_url: postgresql://agent:agentpass@postgres:5432/agentdb
+
+litellm_settings:
+  request_timeout: 120
+  num_retries: 2
+  fallbacks:
+    - mistral: ["mistral-fallback"]
+  success_callback: []
+  failure_callback: []
